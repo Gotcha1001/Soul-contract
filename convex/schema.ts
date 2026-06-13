@@ -8,10 +8,6 @@ export default defineSchema({
     name: v.string(),
     imageUrl: v.optional(v.string()),
     createdAt: v.number(),
-    // Progress tracking
-    currentPuzzleId: v.optional(v.string()), // e.g. "p3"
-    solvedCount: v.number(), // for quick stats
-    lastSolvedAt: v.optional(v.number()),
   }).index("by_clerk_id", ["clerkId"]),
 
   // History of solved puzzles
